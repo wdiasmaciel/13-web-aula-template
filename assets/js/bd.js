@@ -3,7 +3,7 @@ export const usuario = {
     "senha": "admin"
 };
 
-const dados = [
+export const dados_das_noticias = [
   {
     id: 0,
     titulo: "Transporte Público em Belo Horizonte",
